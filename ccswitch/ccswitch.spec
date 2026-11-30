@@ -9,12 +9,12 @@
 # releases/latest (tag v<version>, asset
 # CC-Switch-v<version>-Linux-x86_64.rpm).
 Name:           ccswitch
-Version:        4.0.44
+Version:        4.0.45
 Release:        1%{?dist}
 Summary:        CC Switch - desktop switcher for Claude Code / Codex providers
 License:        MIT
 URL:            https://github.com/farion1231/cc-switch
-Source0:        https://github.com/farion1231/cc-switch/releases/download/v4.0.44/CC-Switch-v4.0.44-Linux-x86_64.rpm
+Source0:        https://github.com/farion1231/cc-switch/releases/download/v4.0.45/CC-Switch-v4.0.45-Linux-x86_64.rpm
 
 ExclusiveArch:  x86_64
 BuildRequires:  cpio
@@ -73,5 +73,7 @@ fi
 %files -f %{_builddir}/%{name}-filelist
 
 %changelog
+* Mon Nov 30 2026 COPR Builder <copr@example.invalid> - 4.0.45-1
+- Update to upstream CC Switch v4.0.45
 * Sat Nov 28 2026 COPR Builder <copr@example.invalid> - 4.0.44-1
 - Initial package: repack the official CC-Switch RPM as ccswitch
