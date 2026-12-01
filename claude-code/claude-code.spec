@@ -10,12 +10,12 @@
 # names the version the official native installer ships, and
 # scripts/check-updates.py rewrites both Version and Source0 from it.
 Name:           claude-code
-Version:        2.1.326
+Version:        2.1.330
 Release:        1%{?dist}
 Summary:        Claude Code - Anthropic's agentic coding tool for the terminal
 License:        LicenseRef-Anthropic-Claude-Code-Commercial-Terms
 URL:            https://code.claude.com/
-Source0:        https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.326/linux-x64/claude
+Source0:        https://storage.googleapis.com/claude-code-dist-86c565f3-f756-42ad-8dfa-d59b1c096819/claude-code-releases/2.1.330/linux-x64/claude
 
 ExclusiveArch:  x86_64
 BuildRequires:  coreutils
@@ -44,5 +44,7 @@ test -x %{buildroot}%{_bindir}/claude
 %{_bindir}/claude
 
 %changelog
+* Tue Dec 01 2026 COPR Builder <copr@example.invalid> - 2.1.330-1
+- Update to upstream Claude Code 2.1.330 (stable channel)
 * Sat Nov 28 2026 COPR Builder <copr@example.invalid> - 2.1.326-1
 - Initial package: native Claude Code binary from the stable channel
