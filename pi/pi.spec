@@ -7,12 +7,12 @@
 # scripts/check-updates.py rewrites Version and Source0 from
 # releases/latest (tag v<version>, asset pi-linux-x64.tar.gz).
 Name:           pi
-Version:        1.7.0
+Version:        1.8.0
 Release:        1%{?dist}
 Summary:        pi - a coding agent for the terminal
 License:        MIT
 URL:            https://pi.dev/
-Source0:        https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-linux-x64.tar.gz
+Source0:        https://github.com/earendil-works/pi/releases/download/v1.8.0/pi-linux-x64.tar.gz
 
 ExclusiveArch:  x86_64
 BuildRequires:  coreutils
@@ -49,5 +49,7 @@ test -L %{buildroot}%{_bindir}/pi
 %{_bindir}/pi
 
 %changelog
+* Thu Dec 03 2026 COPR Builder <copr@example.invalid> - 1.8.0-1
+- Update to upstream pi v1.8.0
 * Sat Nov 28 2026 COPR Builder <copr@example.invalid> - 1.7.0-1
 - Initial package: official pi-linux-x64 release tarball

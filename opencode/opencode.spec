@@ -6,12 +6,12 @@
 # scripts/check-updates.py rewrites Version and Source0 from
 # releases/latest (tag v<version>, asset opencode-linux-x64.tar.gz).
 Name:           opencode
-Version:        1.19.6
+Version:        2.4.4
 Release:        1%{?dist}
 Summary:        The AI coding agent built for the terminal
 License:        MIT
 URL:            https://opencode.ai/
-Source0:        https://github.com/sst/opencode/releases/download/v1.19.6/opencode-linux-x64.tar.gz
+Source0:        https://github.com/sst/opencode/releases/download/v2.4.4/opencode-linux-x64.tar.gz
 
 ExclusiveArch:  x86_64
 BuildRequires:  coreutils
@@ -41,5 +41,7 @@ test -x %{buildroot}%{_bindir}/opencode
 %{_bindir}/opencode
 
 %changelog
+* Thu Dec 03 2026 COPR Builder <copr@example.invalid> - 2.4.4-1
+- Update to upstream opencode v2.4.4
 * Sat Nov 28 2026 COPR Builder <copr@example.invalid> - 1.19.6-1
 - Initial package: official opencode-linux-x64 release binary
