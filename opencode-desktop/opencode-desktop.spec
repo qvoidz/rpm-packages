@@ -14,12 +14,12 @@
 # own package name is "opencode", which collides with the CLI package, so
 # this spec repacks it under the name opencode-desktop.
 Name:           opencode-desktop
-Version:        2.4.4
+Version:        2.4.5
 Release:        1%{?dist}
 Summary:        opencode desktop client (Electron) for Linux
 License:        MIT
 URL:            https://opencode.ai/
-Source0:        https://github.com/sst/opencode/releases/download/v2.4.4/opencode-desktop-linux-x86_64.rpm
+Source0:        https://github.com/sst/opencode/releases/download/v2.4.5/opencode-desktop-linux-x86_64.rpm
 
 ExclusiveArch:  x86_64
 BuildRequires:  cpio
@@ -84,6 +84,8 @@ fi
 %files -f %{_builddir}/%{name}-filelist
 
 %changelog
+* Sat Dec 05 2026 COPR Builder <copr@example.invalid> - 2.4.5-1
+- Update to upstream opencode desktop v2.4.5
 * Thu Dec 03 2026 COPR Builder <copr@example.invalid> - 2.4.4-1
 - Update to upstream opencode desktop v2.4.4
 * Sat Nov 28 2026 COPR Builder <copr@example.invalid> - 1.19.6-1
