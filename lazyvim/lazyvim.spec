@@ -5,8 +5,8 @@
 # automatically by scripts/check-updates.py.
 %global starter_commit 803bc181d7c0d6d5eeba9274d9be49b287294d99
 Name:           lazyvim
-Version:        16.0.2
-Release:        2%{?dist}
+Version:        16.0.3
+Release:        1%{?dist}
 Summary:        LazyVim - Neovim config distribution with the official starter template
 License:        Apache-2.0
 URL:            https://www.lazyvim.org/
@@ -77,6 +77,8 @@ EOF
 %{_bindir}/%{name}
 
 %changelog
+* Wed Dec 09 2026 COPR Builder <copr@example.invalid> - 16.0.3-1
+- Update to upstream LazyVim v16.0.3 (starter template unchanged)
 * Sun Nov 22 2026 COPR Builder <copr@example.invalid> - 16.0.2-2
 - Print usage instructions from the %%post scriptlet: run the lazyvim
   command, first run seeds ~/.config/nvim, and an optional
