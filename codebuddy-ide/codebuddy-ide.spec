@@ -16,12 +16,12 @@
 # The URL embeds a build hash and changes with every release, so
 # scripts/check-updates.py rewrites both Version and Source0 automatically.
 Name:           codebuddy-ide
-Version:        4.12.0.37847260
+Version:        5.0.0.45707234
 Release:        1%{?dist}
 Summary:        CodeBuddy IDE - Tencent's AI-powered IDE for Linux
 License:        LicenseRef-Tencent-CodeBuddy-IDE-Software-License
 URL:            https://www.codebuddy.ai/
-Source0:        https://download.codebuddy.cn/aiide/linux-x64/CodeBuddy-linux-x64-4.12.0.37847260-b4c35ed0-cn.deb
+Source0:        https://download.codebuddy.cn/aiide/linux-x64/CodeBuddy-linux-x64-5.0.0.45707234-80058dbc-cn.deb
 
 ExclusiveArch:  x86_64
 BuildRequires:  binutils
@@ -100,5 +100,7 @@ fi
 %files -f %{_builddir}/%{name}-filelist
 
 %changelog
+* Thu Dec 10 2026 COPR Builder <copr@example.invalid> - 5.0.0.45707234-1
+- Update to upstream CodeBuddy IDE 5.0.0.45707234
 * Sat Nov 28 2026 COPR Builder <copr@example.invalid> - 4.12.0.37847260-1
 - Initial package: repack the official CodeBuddy IDE .deb (domestic channel)
