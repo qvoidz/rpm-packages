@@ -11,8 +11,8 @@
 %global __requires_exclude ^(ld-linux-aarch64|libc\\.musl|libm\\.so\\.6\\(GLIBC_2\\.17)
 
 Name:           iptvnator
-Version:        0.25.0
-Release:        2%{?dist}
+Version:        0.26.0
+Release:        1%{?dist}
 Summary:        Cross-platform IPTV (m3u playlist) player
 License:        MIT
 URL:            https://github.com/4gray/iptvnator
@@ -59,6 +59,8 @@ fi
 %files -f %{_builddir}/%{name}-filelist
 
 %changelog
+* Fri Dec 11 2026 COPR Builder <copr@example.invalid> - 0.26.0-1
+- Update to upstream iptvnator v0.26.0
 * Sun Nov 22 2026 COPR Builder <copr@example.invalid> - 0.25.0-2
 - Own every payload directory in the file list (except /usr/lib and /usr/lib64, which filesystem ships read-only 0555) so uninstall leaves no orphaned empty directories behind
 * Fri Nov 20 2026 COPR Builder <copr@example.invalid> - 0.25.0-1
