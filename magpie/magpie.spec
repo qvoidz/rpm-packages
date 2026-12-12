@@ -8,13 +8,13 @@
 # releases/latest of yetone/magpie-releases (tag v<version>, assets
 # magpie-linux-amd64 and magpie-cli-linux-amd64; both are required).
 Name:           magpie
-Version:        0.1.6199
+Version:        0.1.6319
 Release:        1%{?dist}
 Summary:        Magpie - one local gateway for every AI coding agent
 License:        MIT
 URL:            https://usemagpie.ai/
-Source0:        https://github.com/yetone/magpie-releases/releases/download/v0.1.6199/magpie-linux-amd64
-Source1:        https://github.com/yetone/magpie-releases/releases/download/v0.1.6199/magpie-cli-linux-amd64
+Source0:        https://github.com/yetone/magpie-releases/releases/download/v0.1.6319/magpie-linux-amd64
+Source1:        https://github.com/yetone/magpie-releases/releases/download/v0.1.6319/magpie-cli-linux-amd64
 
 ExclusiveArch:  x86_64
 BuildRequires:  coreutils
@@ -78,6 +78,8 @@ fi
 %{_datadir}/applications/magpie.desktop
 
 %changelog
+* Sat Dec 12 2026 COPR Builder <copr@example.invalid> - 0.1.6319-1
+- Update to upstream Magpie v0.1.6319
 * Fri Dec 11 2026 COPR Builder <copr@example.invalid> - 0.1.6199-1
 - Update to upstream Magpie v0.1.6199
 * Thu Dec 10 2026 COPR Builder <copr@example.invalid> - 0.1.6098-1

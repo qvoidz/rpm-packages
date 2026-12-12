@@ -6,12 +6,12 @@
 # releases/latest (tag rust-v<version>, asset
 # codex-x86_64-unknown-linux-musl.tar.gz).
 Name:           codex
-Version:        0.177.1
+Version:        0.177.3
 Release:        1%{?dist}
 Summary:        Codex CLI - OpenAI's coding agent for the terminal
 License:        Apache-2.0
 URL:            https://developers.openai.com/codex/
-Source0:        https://github.com/openai/codex/releases/download/rust-v0.177.1/codex-x86_64-unknown-linux-musl.tar.gz
+Source0:        https://github.com/openai/codex/releases/download/rust-v0.177.3/codex-x86_64-unknown-linux-musl.tar.gz
 
 ExclusiveArch:  x86_64
 BuildRequires:  coreutils
@@ -41,6 +41,8 @@ test -x %{buildroot}%{_bindir}/codex
 %{_bindir}/codex
 
 %changelog
+* Sat Dec 12 2026 COPR Builder <copr@example.invalid> - 0.177.3-1
+- Update to upstream Codex rust-v0.177.3
 * Fri Dec 11 2026 COPR Builder <copr@example.invalid> - 0.177.1-1
 - Update to upstream Codex rust-v0.177.1
 * Wed Dec 09 2026 COPR Builder <copr@example.invalid> - 0.175.0-1
