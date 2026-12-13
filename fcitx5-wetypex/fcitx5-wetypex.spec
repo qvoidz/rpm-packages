@@ -1,7 +1,7 @@
 %global debug_package %{nil}
 # Upstream release tags look like v<version>-<upstream_rel>, e.g. v3.0.1.684-9.
 # scripts/check-updates.py keeps both globals in sync with the latest tag.
-%global upstream_rel 2
+%global upstream_rel 3
 # Payload bundles its own copies of libkqueue etc.; keep auto-Provides from
 # exposing them as soname provides (would shadow the real Fedora packages).
 %global __provides_exclude ^.*$
@@ -175,6 +175,8 @@ fi
 %files -f %{_builddir}/%{name}-filelist
 
 %changelog
+* Sun Dec 13 2026 COPR Builder <copr@example.invalid> - 3.0.3.697-3
+- Update to upstream v3.0.3.697-3
 * Fri Dec 11 2026 COPR Builder <copr@example.invalid> - 3.0.3.697-2
 - Update to upstream v3.0.3.697-2
 * Fri Dec 04 2026 COPR Builder <copr@example.invalid> - 3.0.2.689-1
