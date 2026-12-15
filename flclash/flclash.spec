@@ -20,7 +20,7 @@
 ExclusiveArch:  x86_64
 
 Name:           FlClash
-Version:        0.9.5
+Version:        0.9.6
 Release:        1%{?dist}
 Summary:        A modern proxy client based on Clash
 License:        GPL-3.0-or-later
@@ -119,6 +119,8 @@ fi
 %files -f %{_builddir}/%{name}-filelist
 
 %changelog
+* Tue Dec 15 2026 COPR Builder <copr@example.invalid> - 0.9.6-1
+- Update to upstream FlClash v0.9.6
 * Fri Nov 27 2026 COPR Builder <copr@example.invalid> - 0.9.5-1
 - Update to upstream FlClash v0.9.5
 * Sun Nov 22 2026 COPR Builder <copr@example.invalid> - 0.9.4-9
