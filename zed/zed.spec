@@ -12,12 +12,12 @@
 # scripts/check-updates.py rewrites Version and Source0 from
 # releases/latest (tag v<version>, asset zed-linux-x86_64.tar.gz).
 Name:           zed
-Version:        1.32.0
+Version:        1.33.0
 Release:        1%{?dist}
 Summary:        Zed - a high-performance, multiplayer code editor
 License:        LicenseRef-Zed-License
 URL:            https://zed.dev/
-Source0:        https://github.com/zed-industries/zed/releases/download/v1.32.0/zed-linux-x86_64.tar.gz
+Source0:        https://github.com/zed-industries/zed/releases/download/v1.33.0/zed-linux-x86_64.tar.gz
 
 ExclusiveArch:  x86_64
 BuildRequires:  coreutils
@@ -94,6 +94,8 @@ fi
 %{_datadir}/icons/hicolor/1024x1024/apps/zed.png
 
 %changelog
+* Thu Dec 17 2026 COPR Builder <copr@example.invalid> - 1.33.0-1
+- Update to upstream Zed v1.33.0
 * Thu Dec 10 2026 COPR Builder <copr@example.invalid> - 1.32.0-1
 - Update to upstream Zed v1.32.0
 * Wed Dec 02 2026 COPR Builder <copr@example.invalid> - 1.31.0-1
