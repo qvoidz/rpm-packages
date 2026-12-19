@@ -5,12 +5,12 @@
 # releases/latest (tag v<version>, asset
 # starship-x86_64-unknown-linux-musl.tar.gz).
 Name:           starship
-Version:        1.28.0
+Version:        1.28.1
 Release:        1%{?dist}
 Summary:        The minimal, blazing-fast, and infinitely customizable prompt
 License:        MIT
 URL:            https://starship.rs/
-Source0:        https://github.com/starship/starship/releases/download/v1.28.0/starship-x86_64-unknown-linux-musl.tar.gz
+Source0:        https://github.com/starship/starship/releases/download/v1.28.1/starship-x86_64-unknown-linux-musl.tar.gz
 
 ExclusiveArch:  x86_64
 BuildRequires:  coreutils
@@ -53,6 +53,8 @@ EOF
 %{_bindir}/starship
 
 %changelog
+* Sat Dec 19 2026 COPR Builder <copr@example.invalid> - 1.28.1-1
+- Update to upstream Starship v1.28.1
 * Mon Dec 07 2026 COPR Builder <copr@example.invalid> - 1.28.0-1
 - Update to upstream Starship v1.28.0
 * Sun Nov 22 2026 COPR Builder <copr@example.invalid> - 1.27.0-2
