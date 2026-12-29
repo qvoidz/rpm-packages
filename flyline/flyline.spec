@@ -7,7 +7,7 @@
 # libflyline-v<version>-x86_64-unknown-linux-gnu.tar.gz (single file
 # libflyline.so.<version>, MIT source / GPL-3.0+ binary when linked to bash).
 Name:           flyline
-Version:        1.11.0
+Version:        1.12.0
 Release:        1%{?dist}
 Summary:        Modern readline replacement for bash, as a loadable builtin
 License:        GPL-3.0-or-later
@@ -57,5 +57,7 @@ EOF
 %config(noreplace) %{_sysconfdir}/profile.d/flyline.sh
 
 %changelog
+* Tue Dec 29 2026 COPR Builder <copr@example.invalid> - 1.12.0-1
+- Update to upstream Flyline v1.12.0
 * Fri Nov 20 2026 COPR Builder <copr@example.invalid> - 1.11.0-1
 - Initial package: wrap the upstream prebuilt bash loadable from the release tarball
