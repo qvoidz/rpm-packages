@@ -20,12 +20,12 @@
 # rewrites Version and Source0 from telegramdesktop/tdesktop
 # releases/latest (tag v<version>, asset td-setup-linux-x64-<version>.tar.xz).
 Name:           telegram-desktop
-Version:        7.5.4
+Version:        7.6.0
 Release:        1%{?dist}
 Summary:        Telegram Desktop messaging app (official portable build)
 License:        LicenseRef-Telegram-Desktop-License
 URL:            https://telegram.org/
-Source0:        https://github.com/telegramdesktop/tdesktop/releases/download/v7.5.4/td-setup-linux-x64-7.5.4.tar.xz
+Source0:        https://github.com/telegramdesktop/tdesktop/releases/download/v7.6.0/td-setup-linux-x64-7.6.0.tar.xz
 Source1:        https://raw.githubusercontent.com/telegramdesktop/tdesktop/dev/Telegram/Resources/art/icon512.png
 
 ExclusiveArch:  x86_64
@@ -120,6 +120,8 @@ fi
 %{_datadir}/applications/org.telegram.desktop.desktop
 
 %changelog
+* Wed Dec 30 2026 COPR Builder <copr@example.invalid> - 7.6.0-1
+- Update to upstream Telegram Desktop v7.6.0
 * Wed Dec 23 2026 COPR Builder <copr@example.invalid> - 7.5.4-1
 - Update to upstream Telegram Desktop v7.5.4
 * Tue Dec 15 2026 COPR Builder <copr@example.invalid> - 7.5.3-1

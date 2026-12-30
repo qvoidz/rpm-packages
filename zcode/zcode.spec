@@ -19,12 +19,12 @@
 # The URL embeds the version and changes with every release, so
 # scripts/check-updates.py rewrites both Version and Source0 automatically.
 Name:           zcode
-Version:        4.2.1
+Version:        4.2.3
 Release:        1%{?dist}
 Summary:        ZCode AI coding workbench desktop client from Z.ai
 License:        Apache-2.0
 URL:            https://zcode.z.ai/
-Source0:        https://cdn-zcode.z.ai/zcode/electron/releases/4.2.1/linux-x64/ZCode-4.2.1-linux-x64.rpm
+Source0:        https://cdn-zcode.z.ai/zcode/electron/releases/4.2.3/linux-x64/ZCode-4.2.3-linux-x64.rpm
 
 ExclusiveArch:  x86_64
 BuildRequires:  cpio
@@ -132,6 +132,8 @@ fi
 %files -f %{_builddir}/%{name}-filelist
 
 %changelog
+* Wed Dec 30 2026 COPR Builder <copr@example.invalid> - 4.2.3-1
+- Update to upstream ZCode 4.2.3
 * Tue Dec 15 2026 COPR Builder <copr@example.invalid> - 4.2.1-1
 - Update to upstream ZCode 4.2.1
 * Wed Dec 09 2026 COPR Builder <copr@example.invalid> - 4.2.0-1
